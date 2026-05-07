@@ -1,0 +1,7 @@
+<suite name="Suite1">
+  <test name="Test1">
+    <classes>
+      <class name="tests.connectiontest.ConnectionTest"/>
+    </classes>
+  </test>
+  </suite>

@@ -1,0 +1,2 @@
+Workspace Name	Connection Name	Host	Port	Database	Secret Name	Username	Password
+WorkspaceforAut-MG	OracleConn	140.82.201.97	50002	orcl	OracleSecret	regression_database	Password
